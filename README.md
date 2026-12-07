@@ -1,16 +1,84 @@
-## Hi there 👋
+<h1 align="center">Wateen Almutairi</h1>
 
-<!--
-**wateen-almutairi/wateen-almutairi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Management Information Systems | Data Analytics | Business Intelligence
+</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I am a Management Information Systems student at Qassim University,
+with a strong interest in Data Analytics, Business Intelligence,
+and data-driven decision-making.
+
+I enjoy transforming data into meaningful insights, analyzing
+business problems, and developing technology-driven solutions.
+
+## Education
+
+- Bachelor's Degree in Management Information Systems
+- Qassim University
+- GPA: 4.15 / 5.00
+- Expected Graduation: January 2027
+
+## Areas of Interest
+
+- Data Analytics
+- Business Intelligence
+- Data Visualization
+- Database Management
+- Business Analysis
+- Systems Analysis and Design
+- Decision Support Systems
+
+---
+
+## Featured Projects
+
+### BASIRAH | Data Analytics & Social Impact
+
+A team-based data analytics project focused on social impact
+measurement and interactive data visualization.
+
+**Achievement:** Finalist at the Kafaat Hackathon 2026.
+
+### OFUQ | Career Guidance System
+
+An individual academic project designed to support students
+and graduates in identifying career opportunities,
+skill gaps, and professional development pathways.
+
+### TAMMEN | Economic Feasibility Study
+
+A comprehensive team-based feasibility study for a smart
+child safety solution, covering market analysis,
+demand forecasting, financial analysis, and profitability.
+
+---
+
+## Professional Development
+
+- Data Analytics Forum 2 — Kafaat, 2026
+- Accelerate Software Development Using Kiro CLI
+  — Qassim University, 2026
+
+## Soft Skills
+
+- Analytical Thinking
+- Problem-Solving
+- Critical Thinking
+- Attention to Detail
+- Communication
+- Teamwork
+
+## Languages
+
+- Arabic — Native
+- English — Advanced
+
+---
+
+<p align="center">
+Turning data into insights and insights into decisions.
+</p>
