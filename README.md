@@ -38,10 +38,13 @@ business problems, and developing technology-driven solutions.
 
 ### BASIRAH | Data Analytics & Social Impact
 
-A team-based data analytics project focused on social impact
-measurement and interactive data visualization.
+A team-based data analytics project focused on beneficiary satisfaction, social impact measurement, and data-driven decision-making.
 
-**Achievement:** Finalist at the Kafaat Hackathon 2026.
+- Analyzed 80 records across 7 executive centers and 3 quarters.
+- Technologies: Python, Pandas, Matplotlib, Google Colab and HTML.
+- Achievement: Finalist at the Kafaat Hackathon 2026.
+
+**[View Project](https://github.com/wateen-almutairi/basirah-data-analytics) | [Interactive Dashboard](https://wateen-almutairi.github.io/basirah-data-analytics/)**
 
 ### OFUQ | Career Guidance System
 
